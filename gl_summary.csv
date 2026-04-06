@@ -1,0 +1,11 @@
+﻿GL CODE,GL NAME,TRANSACTIONS,AMOUNT,TOTAL AMOUNT
+RA001,Taxable Supply,1,500,2000
+RA002,Asset sale,1,500,2000
+RA003,RA003,2,1000,2000
+RA008,Supplies attracting RCM,0,0,2000
+RA009,"	Zero Rated Supply",0,0,2000
+"	RA004",Deemed Exports,0,0,2000
+RA0010,"	Supplies through E-Comm 9-5",0,0,2000
+"	RA006","	Nil Rated Supply",0,0,2000
+RA005,"	Exempt Supply",0,0,2000
+"	RA007","	Non-GST Supply",0,0,2000

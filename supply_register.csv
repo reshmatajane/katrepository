@@ -1,0 +1,6 @@
+Invoice Number,Original invoice number,Original invoice date,Invoice Date,Customer Name,Customer GSTIN,POS number,POS,HSN-Code,Quantity,UQC,Rate,Cess Rate,Taxable Value,CGST,SGST,UTGST,IGST,CESS,TOTAL Invoice VALUE,Location Code,Document Code,Tax Code,Customer Code,Is RCM?,Currency,Document Number,Is TCS Applicable,Shipping Bill Number,Shipping bill Date,Port Code
+771,,,01-07-2024,,,27,Maharashtra,9874433,1,KLL,12,,500,500,500,0,0,0,1000,L1,T1,,C1,N,,771,,A1,12.05.2024,D1
+772,,,01-07-2024,,,27,Maharashtra,9874433,1,MT,12,,500,500,500,0,0,0,1000,L1,T1,,C1,N,,772,,A2,12.05.2024,D2
+773,,,01-07-2024,,,27,Maharashtra,9874433,1,MT,28,,500,500,500,0,0,0,1000,L1,T1,,C1,N,,773,,A3,12.05.2024,D3
+775,,,01-07-2024,,,27,Maharashtra,9874433,1,MT,28,,500,500,500,0,0,0,1000,L1,T9,,C1,N,,775,,A3,12.05.2024,D3
+981,,,01-07-2024,,,27,Maharashtra,9874433,1,MT,28,,500,500,500,0,0,0,1000,L1,T9,,C1,N,,981,,A3,12.05.2024,D3

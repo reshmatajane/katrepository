@@ -1,0 +1,5 @@
+﻿GL Code,Invoice Number,Document Code,Invoice Date,Quantity,Taxable Amount,Customer Name,Customer Code,Tax Code,Location Code,Document Number
+RA001,771,T1,01-07-2024,1,-500,,C1,,L1,771
+RA002,772,T1,01-07-2024,1,-500,,C1,,L1,772
+RA003,773,T1,01-07-2024,1,-500,,C1,,L1,773
+RA003,775,T1,01-07-2024,1,-500,,C1,,L1,775

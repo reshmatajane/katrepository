@@ -1,0 +1,9 @@
+GL Code,Invoice Number,EInvoice No,Description,Document Code,Invoice Date,Quantity,Tax Amount,Customer,Customer code,Location Code,Tag code,Document Number,Cancelled Invoice
+C123,771,,,T1,01-07-2024,1,-500,,C1,L1,,771,
+S123,771,,,T1,01-07-2024,3,-500,,C1,L1,,771,
+CG1,772,,,ES,01-07-2024,1,-500,,C1,L1,,772,
+SG1,772,,,ES,01-07-2024,3,-500,,C1,L1,,772,
+C123,773,,,ES,01-07-2024,1,-500,,C1,L1,,773,
+S123,773,,,ES,01-07-2024,3,-500,,C1,L1,,773,
+C123,775,,,ES,01-07-2024,1,-500,,C1,L1,,775,
+S123,775,,,ES,01-07-2024,3,-500,,C1,L1,,775,
